@@ -1,8 +1,8 @@
 # API d'analyse de sentiment : mise en production
 
-Mini-projet « Mettre en production une API de machine learning » (Master IA & Data Computing, M1, module Big data et architecture d'externalisation).
+Mini-projet "Mettre en production une API de machine learning" (Master IA & Data Computing).
 
-**Groupe :** NOM Prénom, NOM Prénom, ...
+**Groupe :** Rémi BENNADJI, Mathieu CORNE
 
 L'API (FastAPI + scikit-learn) classe un avis de film en français comme `positif` ou `negatif`, avec un score de confiance. Ce dépôt la rend déployable, livrée automatiquement et exécutable sur Kubernetes.
 
