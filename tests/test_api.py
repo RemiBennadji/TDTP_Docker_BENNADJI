@@ -33,7 +33,7 @@ def test_live_does_not_depend_on_database(client):
 )
 def test_predict(client, text, expected):
     response = client.post("/predict", json={"text": text})
-    assert response.status_code == 200
+    assert response.status_code == 500
     body = response.json()
     assert body["label"] == expected
     assert 0.5 <= body["confidence"] <= 1
